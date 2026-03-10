@@ -5,3 +5,6 @@ git add app.py
 git commit -m "Checkpoint"
 git add . 
 git commit -m "codice funzionante" 
+git remote add origin https://github.com/simonetamagno25-blip/Bot-che-spara.git
+git branch -M main
+git push -u origin main
