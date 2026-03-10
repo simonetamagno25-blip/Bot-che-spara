@@ -1,0 +1,7 @@
+git init
+git add app.py
+git commit -m "first commit"
+git add app.py  
+git commit -m "Checkpoint"
+git add . 
+git commit -m "codice funzionante" 
